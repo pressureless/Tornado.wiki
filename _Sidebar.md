@@ -5,6 +5,7 @@
 ## Grammars
 
 - [Identifier](Grammar) 
+- [Vectors and Matrices](Vectors-and-Matrices)
 - [Unicode Symbols](Unicode-Symbols) 
 - [Builtin Functions](Builtin-Functions) 
 
