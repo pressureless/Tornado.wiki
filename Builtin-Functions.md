@@ -1,4 +1,5 @@
-There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. We categorize them into two types, functions that can be call directly or functions that require an import directive.
+There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. 
+We categorize them into two types: functions that can be call directly or functions that require an import directive.
 
 # Functions that can be called directly
 
