@@ -16,7 +16,7 @@ In addition to the normal operators like addition, subtraction, multiplication, 
 
 # Dot Product
 
-# integral Operator
+# Integral Operator
 
 # Transpose Operator
 
