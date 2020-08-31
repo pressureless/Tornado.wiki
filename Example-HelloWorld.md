@@ -56,7 +56,7 @@ int main(int argc, char *argv[])
 ```
 
 Similar to Eigen, the output Numpy code is as follows.
-```
+```Python
 import numpy as np
 import scipy
 import scipy.linalg
