@@ -1,1 +1,1 @@
-tbd
+In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators here.
