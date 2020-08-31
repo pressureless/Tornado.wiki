@@ -96,7 +96,7 @@ if __name__ == '__main__':
 ```
 
 And here is the Latex ouput.
-```
+```Latex
 \documentclass[12pt]{article}
 \usepackage{mathdots}
 \usepackage[bb=boondox]{mathalfa}
