@@ -1,7 +1,7 @@
 The skeleton of a correct input file contains a sequence of statements followed by the keyword ’where’ after which there exist the parameters.
 
 ```
-C=A+B 
+C = A + B 
 
 where
 
