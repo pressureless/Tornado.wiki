@@ -1,4 +1,4 @@
-# How to use our toll.
+# How to use our tool.
 We provide two ways to use our tool, the command line and the GUI.
 
 ## The command line
