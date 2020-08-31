@@ -7,6 +7,12 @@ We categorize them into two types: functions that can be call directly or functi
 Some functions are too common that there's no need to put them into a separate package. Here is the list of them.
 
 log, ln, exp, sqrt
+```
+exp_func ='exp' '(' {hspace} param:expression {hspace} ')'
+log_func ='log' '(' {hspace} param:expression {hspace} ')'
+ln_func ='ln' '(' {hspace} param:expression {hspace} ')'
+sqrt_func = 'sqrt' '(' {hspace} param:expression {hspace} ')'
+```
 
 
 # Functions that need an import directive
