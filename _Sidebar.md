@@ -8,9 +8,10 @@
 - [Identifier](Grammar) 
 - [Data Types](Data-Types) 
 - [Vectors and Matrices](Vectors-and-Matrices)
-- [Unicode Symbols](Unicode-Symbols) 
+- [Summations](Summations)
 - [Functions](Functions)
 - [Builtin Functions](Builtin-Functions)
+- [Unicode Symbols](Unicode-Symbols) 
 
 ## Examples
 
