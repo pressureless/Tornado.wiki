@@ -16,7 +16,7 @@ The parameter for all the four functions can only be scalar value.
 # Functions that need an import directive
 
 For now, we only support the trigonometry library, here is the list of them.
-sin, asin, cos, acos, tan, atan, atan2, sinh, asinh, cosh, acosh, tanh, atanh, cot, sec, csc
+```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```
 
 In order to use them, we need to import them at the beginning of the input file.
 ```
@@ -36,7 +36,7 @@ Atan2 function requires two parameters while other functions all require one par
 
 In addition to the normal function definition, we also provide a power parameter for those functions. Here ```sin^2(2)``` is the same as ```sin(2)^2```. 
 
-We make the type of parameter ```expression``` be flexible. If the function is called without a power, then the parameter can be scalar, vector and matrix. Otherwise, the parameter must be scalar type. 
+We make the type of parameter be flexible. If the function is called without a power, then the parameter can be ```scalar```, ```vector``` and ```matrix```. Otherwise, the parameter must be ```scalar``` type. 
 
 
 
