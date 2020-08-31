@@ -33,7 +33,10 @@ sin_func = 'sin' {'^' integer} '(' {hspace} expression {hspace} ')';
 atan2_func = 'atan2' '(' {hspace} expression {hspace} params_separator {hspace} expression {hspace} ')';
 ```
 Atan2 function requires two parameters while other functions all require one parameter as sin function.
-In addition to the normal function call, we provide a power parameter for those functions. So ```sin^2(2)``` is the same as ```sin(2)^2```.
+
+In addition to the normal function definition, we also provide a power parameter for those functions. Here ```sin^2(2)``` is the same as ```sin(2)^2```. 
+
+We make the type of parameter ```expression``` be flexible. If the function is called without a power, then the parameter can be scalar, vector and matrix. Otherwise, the parameter must be scalar type. 
 
 
 
