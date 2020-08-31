@@ -55,3 +55,67 @@ int main(int argc, char *argv[])
 }
 ```
 
+Similar to Eigen, the output Numpy code is as follows.
+```
+import numpy as np
+import scipy
+import scipy.linalg
+from scipy import sparse
+from scipy.integrate import quad
+from scipy.optimize import minimize
+
+
+def myExpression(A, B):
+    """
+    :param :A : matrix(3, 2)
+    :param :B : matrix(3, 2)
+    """
+    A = np.asarray(A, dtype=np.floating)
+    B = np.asarray(B, dtype=np.floating)
+
+    assert A.shape == (3, 2)
+    assert B.shape == (3, 2)
+
+    C = A + B
+
+    return C
+
+
+def generateRandomData():
+    A = np.random.randn(3, 2)
+    B = np.random.randn(3, 2)
+    return A, B
+
+
+if __name__ == '__main__':
+    A, B = generateRandomData()
+    print("A:", A)
+    print("B:", B)
+    func_value = myExpression(A, B)
+    print("func_value: ", func_value)
+```
+
+And here is the Latex ouput.
+```
+\documentclass[12pt]{article}
+\usepackage{mathdots}
+\usepackage[bb=boondox]{mathalfa}
+\usepackage{mathtools}
+\usepackage{amssymb}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\begin{document}
+\[
+C = A + B
+\]
+
+where
+
+\begin{itemize}
+\item $A \in \mathbb{R}^{ 3 \times 2 }$
+\item $B \in \mathbb{R}^{ 3 \times 2 }$
+\end{itemize}
+
+\end{document}
+```
+
