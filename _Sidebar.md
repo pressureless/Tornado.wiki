@@ -6,6 +6,7 @@
 
 - [Identifier](Grammar) 
 - [Unicode Symbols](Unicode-Symbols) 
+- [Builtin Functions](Builtin-Functions) 
 
 ## Examples
 
