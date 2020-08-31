@@ -21,3 +21,8 @@ h: scalar, scalar -> ℝ : a function that takes two scalar parameters and retur
 ```
 
 # Function Usage
+The way to call a function in our language is straightforward.
+```
+function_operator = func_id '(' {{hspace} params+:expression {{hspace} separators+:params_separator {hspace} params+:expression}} {hspace}')';
+```
+In our language, whether an identifier is a function or not is decided according to the where block.
