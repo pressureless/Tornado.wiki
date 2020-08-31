@@ -3,6 +3,7 @@ I❤️LA
 ## Grammars
 
 - [Identifier](Grammar) 
+- [Unicode Symbols](Unicode Symbols) 
 
 ## Examples
 
