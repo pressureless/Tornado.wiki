@@ -11,6 +11,8 @@
 - [Summations](Summations)
 - [Functions](Functions)
 - [Builtin Functions](Builtin-Functions)
+- [Operators](Operators)
+- [Keywords](Keywords)
 - [Unicode Symbols](Unicode-Symbols) 
 
 ## Examples
