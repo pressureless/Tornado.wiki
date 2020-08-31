@@ -8,7 +8,8 @@
 - [Data Types](Data-Types) 
 - [Vectors and Matrices](Vectors-and-Matrices)
 - [Unicode Symbols](Unicode-Symbols) 
-- [Builtin Functions](Builtin-Functions) 
+- [Functions](Functions)
+- [Builtin Functions](Builtin-Functions)
 
 ## Examples
 
