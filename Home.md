@@ -1,1 +1,1 @@
-Welcome to the Tornado wiki!
+Welcome to the I❤️LA wiki!
