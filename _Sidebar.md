@@ -1,5 +1,7 @@
 <img src="assets/la.png" width=200px>
 
+[Home](Home)
+
 ## Grammars
 
 - [Identifier](Grammar) 
