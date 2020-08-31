@@ -2,7 +2,7 @@
 
 [Home](Home)
 
-## Grammars
+## Grammar
 
 - [Basics](Basics)
 - [Identifier](Grammar) 
