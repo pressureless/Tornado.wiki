@@ -1,3 +1,3 @@
-Welcome to the wiki!
+Welcome to the {} wiki!
 
 If you encounter any bugs, please create an issue!
