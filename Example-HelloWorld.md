@@ -9,7 +9,7 @@ A: matrix(3, 2)
 B: matrix(3, 2)
 ```
 
-Different statements in {} should be separated by a line or a semicolon, so are the parameters. When compiling the source code, {} will use the file name as the name of the output function. For some languages like Python with Numpy, we even create a helper function that generates corresponding random data as the parameters, thus we can call the output function with those parameters in main function. It will teach the user how to use the function.
+Different statement in {} should be separated by a line or a semicolon, so are the parameters. When compiling the source code, {} will use the file name as the name of the output function. For some languages like Python with Numpy, we even create a helper function that generates corresponding random data as the parameters, thus we can call the output function with those parameters in main function. It will teach the user how to use the function.
 
 The output Eigen code is as follows. The user can directly compile and run the code. It will print the return value of the generated function.
 ```C++
