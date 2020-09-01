@@ -12,7 +12,7 @@ identifier_alone = !KEYWORDS /[A-Za-z\p{Ll}|\p{Lu}|\p{Lo}]/ | '`' /[^`]*/ '`'
 
 
 # Identifier with subscripts
-Identifier with subscripts usually represents an item in a sequence or matrix. 
+Identifier with subscripts usually represents an item in a sequence or matrix. For now, the maximum count of subscripts is 2.
 ```
 identifier_with_subscript = identifier_alone '_' identifier_alone {identifier_alone};
 ```
