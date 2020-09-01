@@ -16,7 +16,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -o OUTPUT, --output OUTPUT
                         Type of output languages
-  --GUI                 Editor for I heart LA
+  --GUI                 Editor for {}
 ```
 
 The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically.
@@ -25,7 +25,7 @@ The GUI will show up as long as ```--GUI``` option exists. In this case, if ther
 
 # The skeleton of a valid input
 
-The input file consists of four parts: directives, expressions, the keyword ```where``` and the parameters. We take the following example to show the usage.
+The input file consists of four parts: ```directives```, ```statement```, the keyword ```where``` and ```parameters```. We take the following example to show the usage.
 ```
 from trigonometry: sin
 
@@ -35,3 +35,8 @@ where
 
 a: scalar: angle 
 ```
+
+We use line or semicolon as separator between different parts. For all the parts, only statement is required, the other three are optional. 
+
+Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives.
+
