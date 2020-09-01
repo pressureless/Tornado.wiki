@@ -16,4 +16,12 @@ Identifier with subscripts usually represents an item in a sequence or matrix.
 ```
 identifier_with_subscript = identifier_alone '_' identifier_alone {identifier_alone};
 ```
-If it's used inside the where block, then the parameter will be a sequence of specific type.
+For identifier with one subscript, if it's used inside the where block, then the parameter will be a sequence of specific type. If it's used inside summation, then the subscript is the summation base.
+
+For identifier with two subscripts, it means the an item in a matrix. In the following example, matrix C is computed by the elementwise product of matrix A and B.
+```
+C_ij = A_ij B_ij
+where
+A: ℝ ^ (2 × 2): a matrix
+B: ℝ ^ (2 × 2): a matrix
+```
