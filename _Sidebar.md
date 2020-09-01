@@ -5,7 +5,7 @@
 ## Grammar
 
 - [Basics](Basics)
-- [Identifier](Identifiers) 
+- [Identifiers](Identifier) 
 - [Data Types](Data-Types) 
 - [Vectors and Matrices](Vectors-and-Matrices)
 - [Summations](Summations)
