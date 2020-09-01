@@ -1,4 +1,4 @@
-In this example, we'll learn how to use identifier with backticks.
+In this example, we'll show how to use identifier with backticks.
 
 ```
 A = `!@#$%^&*()_+-=<>?,./;':"` `बलवान किया उपलब्ध संस्थान केन्द्रित`  `ΦΧΨΩΥΣΠΞΘΔΓ`
