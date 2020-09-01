@@ -21,4 +21,7 @@ In addition to the normal operators like addition, subtraction, multiplication, 
 # Transpose Operator
 
 # Solver Operator
-
+This operator allows users to solve an linear equation.
+```
+solver_operator = identifier {hspace} '\' {hspace} identifier;
+```
