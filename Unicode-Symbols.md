@@ -19,7 +19,7 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 ∅
 
 →
-|    |  |   
+| Symbol   |  |   
 |--- |---| 
 |  ×  | Separator among parameters in function  | 
 |  π  | Math PI  |   
