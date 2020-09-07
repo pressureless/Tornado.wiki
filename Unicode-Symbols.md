@@ -1,27 +1,7 @@
 We use many unicode symbols in our grammar. Here we list all of them and show where they are used.
-
-×
-
-π
-
-ℝ
-
-ℤ
-
-○
-
-⨂
-
-⋅
-
-ᵀ
-
-∅
-
-→
-| Symbol   |  |   
+| Symbol   | Description |   
 |--- |---| 
-|  ×  | Separator among parameters in function  | 
+|  ×  | Separator among parameters in function or between dimension in matrix definition  | 
 |  π  | Math PI  |   
 |  ℝ  | Real type  |   
 |  ℤ  | Integer type  |   
