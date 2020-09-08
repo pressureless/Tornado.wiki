@@ -7,7 +7,7 @@ sum_operator
 ```
 We use ```identifier_alone``` to specify the subscript of summation. In addition, we can add if conditions to limit the subscript.
 
-In the following example, parameter ```A``` is a sequence of scalar value, ```B``` is the summation over all the elements in ```A```.
+In the following example, parameter ```A``` is a sequence of scalar value, return value ```B``` is the summation over all the elements in ```A```.
 ```
 B = sum_i A_i
 where
