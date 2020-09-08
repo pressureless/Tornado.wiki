@@ -35,14 +35,22 @@ a: scalar
 b: scalar
 ```
 
-All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```T``` is a 4×2 matrix.
+All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```T``` is a ```4×2``` matrix.
 ```
 T = [P Q]
 where
 P: ℝ ^ (2 × 2): a matrix
 Q: ℝ ^ (2 × 2): a matrix
 ```
-If scalar 
+If scalar and matrix are used together inside a block matrix, we lift the scalar to a matrix if we can get a valid dimension. 
+```
+S = [P 0
+     1 Q]
+where
+P: ℝ ^ (2 × 2): a matrix
+Q: ℝ ^ (2 × 2): a matrix
+```
+We do the dimension inference based on each row or each column. In the above example, since ```P``` is a ```2×2``` matrix, we know all the elements in the first row should be a matrix with ```2``` rows and all the elements in the first column should be a matrix with ```2``` columns. Similarly, by the dimension of ```Q```, we can finally infer the dimensions of the lifted matrix for ```0``` and ```1```, they are both regarded as a ```2×2``` matrix with all the elements be ```0``` and ```1```. ```S``` is a ```4×4``` matrix.
 
 # Number matrix
 Number matrix is defined as follows.
