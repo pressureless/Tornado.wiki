@@ -41,7 +41,7 @@ cross_product_operator = factor {hspace} '×' {hspace} factor;
 kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
-Most of these products have similar grammar while inner product support additional subscript. If ```a``` and ```b``` are ```n``` vectors and ```M``` is ```n×n``` matrix then ```c = <a, b>_M``` is a scalar ```c = bᵀ * M * a```
+Most of these products have similar grammar while inner product supports additional subscript. For expression like ```c = <a, b>_M```, if ```a``` and ```b``` are ```n``` vectors and ```M``` is ```n×n``` matrix then ```c``` is a scalar ```c = bᵀ * M * a```
 
 For ```inner product```, ```cross product``` and ```dot product```, the two ```factors``` must be vectors with same dimension. For ```cross product```, the dimension must be ```3```.
 
