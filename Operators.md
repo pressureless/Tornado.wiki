@@ -64,13 +64,22 @@ B: ℝ ^ (2 × 2): a matrix
 ```
 
 # Integral Operator
+Integral operator can only output code for Numpy and Latex. We support two ways to specify the upper bound and lower bound for integration.
 ```
 integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} ('d'|'∂') identifier_alone;
 
 domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
 ```
+In the following example, ```b``` and ```c``` are the same. The integrand is ```a*i```
+```
+b = int_[1, 2] ia ∂i
+c = int_1^2 ia ∂i
+where 
+a: scalar
+```
 
 # Optimization Operator
+Optimization operator can only output code for Numpy and Latex. 
 ```
 optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' {hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
 ```
