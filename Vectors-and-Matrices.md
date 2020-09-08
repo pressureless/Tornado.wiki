@@ -75,6 +75,33 @@ C = [A I; 2 I_2]
 where
 A: ℝ ^ (2 × 2): a matrix
 ```
-Here ```I_2``` represents a ```2×2``` identity matrix and ```I``` is an identity matrix with unknown dimensions. Based on ```A``` and ```I_2```, we can lift ```2``` and ```I``` to ```I_2``` matrices.
+Here ```I_2``` represents a ```2×2``` identity matrix and ```I``` is an identity matrix with unknown dimensions. Based on ```A``` and ```I_2```, we can lift ```2``` and ```I``` to ```2×2``` matrices.
 
 # Sparse matrix
+```
+sparse_matrix
+    = '{' {hspace} sparse_if_conditions
+    {{separator_with_space}+ {hspace} statement {hspace} 'otherwise' }
+    {{separator_with_space}+ {hspace} 'is' {hspace} (integer | identifier) {hspace} '×' {hspace} (integer | identifier)}
+    ;
+sparse_if_conditions
+    = sparse_if_conditions {separator_with_space}+ sparse_if_condition
+    | sparse_if_condition
+    ;
+sparse_if_condition
+    = statement {hspace} 'if' {hspace} if_condition
+    | if_condition  {hspace} ':' {hspace} statement
+    ;
+```
+Sparse matrix use if conditions to specify values.
+```
+G_ij = { P_ij + J_ij  if  ( i , j ) ∈ E
+0 otherwise
+is 10  × 10
+
+where
+
+P: ℝ ^ (4 × 4): a matrix
+J: ℝ ^ (4 × 4): a matrix
+E: { ℤ × ℤ } 
+```
