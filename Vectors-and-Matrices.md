@@ -50,7 +50,7 @@ where
 P: ℝ ^ (2 × 2): a matrix
 Q: ℝ ^ (2 × 2): a matrix
 ```
-We do the dimension inference based on each row or each column. In the above example, since ```P``` is a ```2×2``` matrix, we know all the elements in the first row should be a matrix with ```2``` rows and all the elements in the first column should be a matrix with ```2``` columns. Similarly, by the dimension of ```Q```, we can finally infer the dimensions of the lifted matrix for ```0``` and ```1```, they are both regarded as a ```2×2``` matrix with all the elements be ```0``` and ```1```. ```S``` is a ```4×4``` matrix.
+We do the dimension inference based on each row or each column. In the above example, since ```P``` is a ```2×2``` matrix, we know all the elements in the first row should be a matrix with ```2``` rows and all the elements in the first column should be a matrix with ```2``` columns. Similarly, by the dimension of ```Q```, we can finally infer the dimensions of the lifted matrix for ```0``` and ```1```, they are both regarded as a ```2×2``` matrix with all the elements be ```0``` or ```1```. Finally we know ```S``` is a ```4×4``` matrix.
 
 # Number matrix
 Number matrix is defined as follows.
