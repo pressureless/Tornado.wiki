@@ -81,7 +81,9 @@ a: scalar
 # Optimization Operator
 Optimization operator can only output code for Numpy and Latex. 
 ```
-optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' {hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
+optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' 
+{hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} 
+SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
 ```
 In this example, ```i``` is the variable with real type, the object function is ```3i+a```, the optimization contains two constraints, ```i>4``` and ```i<9```, ```b``` is set as the minimized value.
 ```
