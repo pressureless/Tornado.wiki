@@ -11,11 +11,11 @@ In the following example, ```A``` is a sequence of scalar value, ```B``` is the 
 ```
 B = sum_i A_i
 where
-A:scalar
+A_k:scalar
 ```
 If we need to limit the range of the subscript, we can use the second definition of grammar ```summation```.
 ```
 B = sum_(i for i < 10) A_i
 where
-A:scalar
+A_k:scalar
 ```
