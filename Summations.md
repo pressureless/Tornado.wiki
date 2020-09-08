@@ -15,7 +15,7 @@ A_k:scalar
 ```
 The subscript ```k``` in the where block only means the parameter ```A``` is a sequence, it has nothing to do with the subscript in summation. We can use any identifier here. 
 
-If we need to limit the range of the subscript, we can use the second definition of grammar ```summation```.
+If we need to limit the range of the subscript, we can use the second definition as follows.
 ```
 B = sum_(i for i < 10) A_i
 where
