@@ -69,4 +69,12 @@ A: ℝ ^ (2 × 2): a matrix
 ```
 In the above example, ```1_2,2``` represents a ```2×2``` matrix with ```1```, ```0_2,2``` represents a ```2×2``` matrix with ```0```. With the dimensions of ```A```,  ```1_2,2``` and ```0_2,2```, we can lift scalar ```0``` to a ```2×2``` zeros matrix, then ```B``` will be a ```4×4``` matrix.
 
+For identity matrix, we only need one subscript to specify its dimension. If ```I``` is used without a subscript inside a block matrix, we can also infer the valid dimension for it. 
+```
+C = [A I; 2 I_2]
+where
+A: ℝ ^ (2 × 2): a matrix
+```
+Here we have two elements with ```I```, ```
+
 # Sparse matrix
