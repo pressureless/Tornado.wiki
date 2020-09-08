@@ -21,7 +21,7 @@ B = sum_(i for i < 10) A_i
 where
 A_k:scalar
 ```
-Summation is ```conservative```, it will not include ```addition``` and ```subtraction``` by default. The summation expression is ```A_i a``` in the following example. If we do need to include addition here, then we need to wrap the expression with parenthesis, the new expression will be ```sum_i (A_i a + 3)```
+Summation is defined as ```conservative```, it will not include ```addition``` and ```subtraction``` by default. In the following example the summation expression is ```A_i a```. If we do need to include addition here, we can wrap the expression with parenthesis, the new expression will be ```sum_i (A_i a + 3)```
 ```
 B = sum_i A_i a + 3
 where 
