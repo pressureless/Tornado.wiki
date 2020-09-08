@@ -27,7 +27,7 @@ where
 a: scalar
 b: scalar
 ```
-Matrix ```A``` is defined as a ```2x2``` matrix. All the element in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector. In the next example, matrix ```C``` is a 4x2 matrix.
+Matrix ```A``` is defined as a ```2×2``` matrix. All the element in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector. In the next example, matrix ```C``` is a 4×2 matrix.
 ```
 C = [A B]
 where
