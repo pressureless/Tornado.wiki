@@ -1,7 +1,6 @@
-Vectors and matrices are the core parts in our language. We'll show how to define and use them.
-# Normal matrix
-Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
-First let's consider dense matrix.
+Vectors and matrices are the core parts in our language. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
+# Dense matrix
+The grammar for dense matrix is as follows.
 ```
 matrix = '[' {hspace} rows {hspace} ']' | '⎡' {hspace} rows {hspace} '⎦';
 rows = rows {separator_with_space}+ row {hspace}
@@ -34,3 +33,5 @@ number_matrix
     ;
 ```
 Number matrix can only be used inside the block matrix. It's convenient to represent some sub matrices consisting of numbers. For example, the identity matrix and zero matrix.
+
+# Sparse matrix
