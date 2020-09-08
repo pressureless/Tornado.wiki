@@ -23,7 +23,7 @@ norm_operator = ('||' {hspace} expression {hspace} '||'
 ```
 
 # Products
-We support various products like inner product, frobenius product, hadamard product, cross product, kronecker product and dot product.
+We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```.
 ```
 inner_product_operator = (('<' {hspace} expression {hspace} ',' {hspace} expression {hspace} '>')
     | ('⟨' {hspace} expression {hspace} ',' {hspace} expression {hspace} '⟩'))
@@ -36,17 +36,20 @@ kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
 
+
 # Transpose Operator
 ```
 trans_operator = factor 'ᵀ';
 ```
 We support two methods to define transpose operator. Either normal ```^T``` in ```power``` operator or a unicode ```ᵀ```
 
+
 # Solver Operator
 This operator allows users to solve an linear equation.
 ```
 solver_operator = identifier {hspace} '\' {hspace} identifier;
 ```
+
 # Integral Operator
 ```
 integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} ('d'|'∂') identifier_alone;
