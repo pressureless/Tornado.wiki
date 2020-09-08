@@ -24,7 +24,7 @@ The first statement defines a new sequence ```C``` which is just a copy of ```A`
 
 ```E``` is another summation, since the dimension of ```A``` and ```B``` are the same, the summation is valid. We use parenthesis to wrap the addition.
 
-```F``` shows nested summations.
+```F``` is calculated with nested summations. The expression for the first summation is the multiplication of the element in ```A``` with the result of second summation ```sum_j w_j```.
 
 ```T``` shows the quick way to specify the elements inside a matrix. 
 
