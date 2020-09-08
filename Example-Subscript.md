@@ -1,20 +1,23 @@
-In this example, we'll show how to use subscripts. We have 4 parameters here, ```A``` and ```B``` are both sequence of matrix, ```w``` is a sequence of scalar, ```P``` is a matrix.
+In this example, we'll show how to use subscripts. 
 ```
-B_i = A_i
-C = sum_j A_j
-D = sum_i (A_i + B_i)
-E = sum_i A_i sum_j w_j
+C_i = A_i
+D = sum_j A_j
+E = sum_i (A_i + B_i)
+F = sum_i A_i sum_j w_j
 T_ij = P_ij P_ij
 
 Q = P
 Q_ii = sum_(j for j ≠ i ) Q_ij
 
 where
+
 A_i: ℝ ^ (2 × 2): a sequence
 B_i: ℝ ^ (2 × 2): a sequence
 w_j: scalar: a sequence 
 P: ℝ ^ (2 × 2): a matrix
 ```
+In the where block, we have 4 parameters, ```A``` and ```B``` are both sequence of matrix, since they use the same subscript ```i```, we will check the dimension in output language. Parameter ```w``` is a sequence of scalar, ```P``` is a matrix.
+
 
 The output Eigen code is as follows.
 ```C++
@@ -22,6 +25,7 @@ The output Eigen code is as follows.
  * myExpression
  *
  * @param A  ℝ ^ (2 × 2): a sequence
+ * @param B  ℝ ^ (2 × 2): a sequence
  * @param w  scalar: a sequence 
  * @param P  ℝ ^ (2 × 2): a matrix
  * @return Q
@@ -38,9 +42,9 @@ Eigen::Matrix<double, 2, 2> myExpression(
     assert( B.size() == _dim_1 );
     assert( w.size() == _dim_0 );
 
-    std::vector<Eigen::Matrix<double, 2, 2>> B(_dim_1);
+    std::vector<Eigen::Matrix<double, 2, 2>> C(_dim_1);
     for( int i=0; i<_dim_1; i++){
-        B[i] = A[i];
+        C[i] = A[i];
     }
 
 
@@ -48,13 +52,13 @@ Eigen::Matrix<double, 2, 2> myExpression(
     for(int j=0; j<A.size(); j++){
         _sum_0 += A[j];
     }
-    Eigen::Matrix<double, 2, 2> C = _sum_0;
+    Eigen::Matrix<double, 2, 2> D = _sum_0;
 
     Eigen::MatrixXd _sum_1 = Eigen::MatrixXd::Zero(2, 2);
     for(int i=0; i<B.size(); i++){
         _sum_1 += (A[i] + B[i]);
     }
-    Eigen::Matrix<double, 2, 2> D = _sum_1;
+    Eigen::Matrix<double, 2, 2> E = _sum_1;
 
     Eigen::MatrixXd _sum_2 = Eigen::MatrixXd::Zero(2, 2);
     for(int i=0; i<A.size(); i++){
@@ -64,7 +68,7 @@ Eigen::Matrix<double, 2, 2> myExpression(
         }
         _sum_2 += A[i] * _sum_3;
     }
-    Eigen::Matrix<double, 2, 2> E = _sum_2;
+    Eigen::Matrix<double, 2, 2> F = _sum_2;
 
     Eigen::MatrixXd T = Eigen::MatrixXd::Zero(2, 2);
     for( int i=0; i<2; i++){
@@ -93,6 +97,7 @@ The output Numpy code is as follows.
 def myExpression(A, B, w, P):
     """
     :param :A : ℝ ^ (2 × 2): a sequence
+    :param :B : ℝ ^ (2 × 2): a sequence
     :param :w : scalar: a sequence 
     :param :P : ℝ ^ (2 × 2): a matrix
     """
@@ -108,19 +113,19 @@ def myExpression(A, B, w, P):
     assert w.shape == (_dim_0,)
     assert P.shape == (2, 2)
 
-    B = np.zeros((_dim_1, 2, 2))
+    C = np.zeros((_dim_1, 2, 2))
     for i in range(_dim_1):
-        B[i] = A[i]
+        C[i] = A[i]
 
     _sum_0 = np.zeros((2, 2))
     for j in range(len(A)):
         _sum_0 += A[j]
-    C = _sum_0
+    D = _sum_0
 
     _sum_1 = np.zeros((2, 2))
     for i in range(len(B)):
         _sum_1 += (A[i] + B[i])
-    D = _sum_1
+    E = _sum_1
 
     _sum_2 = np.zeros((2, 2))
     for i in range(len(A)):
@@ -128,7 +133,7 @@ def myExpression(A, B, w, P):
         for j in range(len(w)):
             _sum_3 += w[j]
         _sum_2 += A[i] * _sum_3
-    E = _sum_2
+    F = _sum_2
 
     T = np.zeros((2, 2))
     for i in range(2):
@@ -157,13 +162,13 @@ Here is the Latex ouput.
 \DeclareMathOperator*{\argmin}{arg\,min}
 \begin{document}
 \[
-B_{i} = A_{i}\]
+C_{i} = A_{i}\]
 \[
-C = \sum_j A_{j}\]
+D = \sum_j A_{j}\]
 \[
-D = \sum_i (A_{i} + B_{i})\]
+E = \sum_i (A_{i} + B_{i})\]
 \[
-E = \sum_i A_{i} \cdot \sum_j w_{j}\]
+F = \sum_i A_{i} \cdot \sum_j w_{j}\]
 \[
 T_{i,j} = P_{i,j} \cdot P_{i,j}\]
 \[
