@@ -1,6 +1,28 @@
 Vectors and matrices are the core parts in our language. We'll show how to define and use them.
 # Normal matrix
-Matrix type is defined in 
+Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
+First let's consider dense matrix.
+```
+matrix = '[' {hspace} rows {hspace} ']' | '⎡' {hspace} rows {hspace} '⎦';
+rows = rows {separator_with_space}+ row {hspace}
+    | rows {separator_with_space}+
+    | row {hspace}
+    ;
+row = '|' {hspace} row {hspace} '|'
+    | row_with_commas {hspace} expr_in_matrix
+    | row_with_commas
+    | expr_in_matrix
+    ;
+row_with_commas = row_with_commas {hspace} expr_in_matrix ({hspace} ',' | {hspace}+)
+    | {hspace} expr_in_matrix ({hspace} ',' | {hspace}+)
+    ;
+expr_in_matrix = addition_in_matrix
+    | subtraction_in_matrix
+    | ['-'] term_in_matrix
+    ;
+```
+
+
 
 # Number matrix
 Number matrix is defined as follows.
