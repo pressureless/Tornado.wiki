@@ -1,12 +1,16 @@
 In addition to the normal operators like addition, subtraction, multiplication, division, summation, we list other operators here.
 
 # Power
+We use two special rules to differentiate transpose and inverse matrix from the normal power.
 ```
 power_operator = factor {hspace} '^T'
     | factor {hspace} '^(-1)'
     | factor {hspace} '^' {hspace} factor
     ;
 ```
+For the first rule, if ```T``` hasn't been defined, the it means transpose operator, otherwise it's regarded as the normal power.
+
+For the second rule, ```factor``` is supposed to be a matrix.
 
 # Norm
 ```
