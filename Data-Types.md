@@ -23,11 +23,11 @@ vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
 ```
 We can use ```ℝ``` and ```ℤ``` to specify data type in vector. Keyword ```vector``` means real type. ```dimension``` tells the size of vector.
 
-We can define vector parameters ```a```,```b```,```c``` inside ```where``` block as follows, all of them have dimension ```n```.
+We can define vector parameters ```A```,```B```,```C``` inside ```where``` block as follows, all of them have dimension ```n```.
 ```
-a: vector(n) : a vector with real type
-b: ℝ^(n) : a vector with real value 
-c: ℤ^n : a vector with integers
+A: vector(n) : a vector with real type
+B: ℝ^(n) : a vector with real value 
+C: ℤ^n : a vector with integers
 ```
 # Matrix
 Matrix is be defined as follows.
@@ -38,11 +38,11 @@ matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} di
 ```
 The grammar is similar to Vector, we need two ```dimension``` to specify the matrix.
 
-We can define matrix parameters ```a```,```b```,```c``` inside ```where``` block as follows, all of them have dimensions ```n×n```.
+We can define matrix parameters ```A```,```B```,```C``` inside ```where``` block as follows, all of them have dimensions ```n×n```.
 ```
-a: matrix(n, n) : a matrix with real type
-b: ℝ^(n × n) : a matrix with real value
-c: ℤ^(n × n) : a matrix with integers
+A: matrix(n, n) : a matrix with real type
+B: ℝ^(n × n) : a matrix with real value
+C: ℤ^(n × n) : a matrix with integers
 ```
 
 # Set
@@ -57,6 +57,16 @@ set_type
 In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings to specify the dimension for the set.
 # Sequence
 We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
+
+The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
+
+We can define sequence parameters ```A```,```B```,```C``` inside ```where``` block as follows, ```A``` and ```B``` have same length.
+```
+A_i: matrix(n, n) : a sequence of matrice
+B_i: ℝ^n : a sequence of vectors
+C_j: scalar : a sequence of scalar
+```
+
 
 # Function
 The grammar for function is defined in [Functions](Functions) and [Builtin Functions](Builtin-Functions) pages
