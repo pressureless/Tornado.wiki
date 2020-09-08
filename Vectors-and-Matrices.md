@@ -20,7 +20,14 @@ expr_in_matrix = addition_in_matrix
     | ['-'] term_in_matrix
     ;
 ```
-
+First let's see a very simple matrix. 
+```
+A = [a 2; b 3]
+where
+a: scalar
+b: scalar
+```
+Matrix ```A``` is define as a ```2x2``` matrix. All the element in ```A``` are scalar value.
 
 
 # Number matrix
