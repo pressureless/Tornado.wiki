@@ -33,7 +33,7 @@ If ```expression``` is a scalar, then norm will be the absolute value.
 
 If ```expression``` is a vector, then norm will be the absolute value.
 
-If ```expression``` is a matrix, the subscript can only be ```F``` or ```∞```, representing the frobenius norm and the nuclear norm.
+If ```expression``` is a matrix, the subscript can only be ```F``` or ```∞```, representing the ```frobenius norm``` and the ```nuclear norm```.
 
 # Products
 We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```. 
