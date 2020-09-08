@@ -31,7 +31,7 @@ norm_operator = ('||' {hspace} expression {hspace} '||'
 
 If ```expression``` is a scalar, then norm will be the absolute value.
 
-If ```expression``` is a vector, then norm will be the absolute value.
+If ```expression``` is a vector, the subscript and superscript can appear together. If ```v``` is ```n``` vector and ```M``` is a ```n×n``` matrix, then the expression ```||v||_M``` is translated as ```sort(vᵀ * M * v)```.
 
 If ```expression``` is a matrix, the subscript can only be ```F``` or ```∞```, representing the ```frobenius norm``` and the ```nuclear norm```.
 
