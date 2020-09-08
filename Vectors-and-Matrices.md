@@ -20,7 +20,7 @@ expr_in_matrix = addition_in_matrix
     | ['-'] term_in_matrix
     ;
 ```
-First let's see a very simple matrix. 
+We use ```space``` or ```,``` to separate different elements in a row and use ```;``` or ```new line``` to separate different rows. First let's see a very simple matrix. 
 ```
 A = [a 2; b 3]
 where
