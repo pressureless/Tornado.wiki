@@ -41,9 +41,9 @@ cross_product_operator = factor {hspace} '×' {hspace} factor;
 kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
-For ```inner product```, ```cross product``` and ```dot product```, the two ```factor``` must be vectors with same dimension. For ```cross product```, the dimensions must be ```3```.
+For ```inner product```, ```cross product``` and ```dot product```, the two ```factors``` must be vectors with same dimension. For ```cross product```, the dimension must be ```3```.
 
-For ``frobenius product```, ```hadamard product``` and ```kronecker product```, they can be either vectors or matrices with sam dimensions.
+For ``frobenius product```, ```hadamard product``` and ```kronecker product```, they can be either vectors or matrices with same dimensions.
 
 # Transpose Operator
 ```
