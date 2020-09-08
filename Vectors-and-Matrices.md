@@ -93,7 +93,7 @@ sparse_if_condition
     | if_condition  {hspace} ':' {hspace} statement
     ;
 ```
-Sparse matrix use if conditions to specify values. In the following example, we define a ```2×2``` sparse matrix ```G```. Parameter ```E``` is a set with 2 dimensions. If the row index and column index are in the set, the value will be the addition of elements with the same indices from matrix ```P``` and ```J```. The remaining value is set to ```0```.
+Sparse matrix use if conditions to specify values. In the following example, we define a ```10×10``` sparse matrix ```G```. Parameter ```E``` is a set with 2 dimensions. If the row index and column index are in the set, the value in ```G``` will be the addition of elements with the same indices from matrix ```P``` and ```J```. Otherwise the value is set as ```0```.
 ```
 G_ij = { P_ij + J_ij  if  ( i , j ) ∈ E
 0 otherwise
