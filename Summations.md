@@ -14,9 +14,17 @@ where
 A_k:scalar
 ```
 The subscript ```k``` in the where block only means the parameter ```A``` is a sequence, it has nothing to do with the subscript in summation. We can use any identifier here. 
+
 If we need to limit the range of the subscript, we can use the second definition of grammar ```summation```.
 ```
 B = sum_(i for i < 10) A_i
 where
 A_k:scalar
+```
+Summation is ```conservative```, it will not include ```addition``` and ```subtraction``` by default. The summation expression is ```A_i a``` in the following example. If we do need to include addition here, then we need to wrap the expression with parenthesis, the new expression will be ```sum_i (A_i a + 3)```
+```
+B = sum_i A_i a + 3
+where 
+A_k:scalar
+a:scalar
 ```
