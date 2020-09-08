@@ -67,6 +67,6 @@ B = [A 1_2,2; 0 0_2,2]
 where
 A: ℝ ^ (2 × 2): a matrix
 ```
-In the above example, ```1_2,2``` represents a ```2×2``` matrix with ```1```, ```0_2,2``` represents a ```2×2``` matrix with ```0```. With the dimensions of ```A```,  ```1_2,2``` and ```0_2,2```, we can lift scalar 0 to a ```2×2``` zeros matrix, then ```B``` will be a ```4×4``` matrix.
+In the above example, ```1_2,2``` represents a ```2×2``` matrix with ```1```, ```0_2,2``` represents a ```2×2``` matrix with ```0```. With the dimensions of ```A```,  ```1_2,2``` and ```0_2,2```, we can lift scalar ```0``` to a ```2×2``` zeros matrix, then ```B``` will be a ```4×4``` matrix.
 
 # Sparse matrix
