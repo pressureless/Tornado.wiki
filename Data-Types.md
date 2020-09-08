@@ -16,7 +16,13 @@ vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
 ```
 We can use ```ℝ``` and ```ℤ``` to specify data type in vector. Keyword ```vector``` means real type. ```dimension``` tells the size of vector.
 # Matrix
-
+Matrix is be defined as follows.
+```
+matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
+    | ('ℝ'|'ℤ') {hspace} '^' {hspace} '(' {hspace} dimension  {hspace} '×' {hspace} dimension {hspace}')'  {{hspace}+ matrix_attribute}
+    ;
+```
+The grammar is similar to Vector, we need two ```dimension``` to specify the matrix.
 # Set
 
 # Sequence
