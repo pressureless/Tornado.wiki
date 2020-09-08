@@ -105,4 +105,4 @@ P: ℝ ^ (4 × 4): a matrix
 J: ℝ ^ (4 × 4): a matrix
 E: { ℤ × ℤ } 
 ```
-The output code related to matrix is in Subscript page.
+The output code related to matrix is in [Matrix](Example-Matrix)  page.
