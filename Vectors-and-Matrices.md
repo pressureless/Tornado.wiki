@@ -27,7 +27,9 @@ where
 a: scalar
 b: scalar
 ```
-Matrix ```A``` is defined as a ```2×2``` matrix. All the element in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```C``` is a 4×2 matrix.
+Matrix ```A``` is defined as a ```2×2``` matrix. The first row contains ```a``` and ```2``` while the second row contains ```b``` and ```3```. Outside a matrix, ```space``` means multiplication while it has different meaning inside a matrix. We have to use ```juxtaposition``` or ```*``` for multiplication inside a matrix.
+
+All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```C``` is a 4×2 matrix.
 ```
 C = [A B]
 where
