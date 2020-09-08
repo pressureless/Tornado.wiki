@@ -1,4 +1,4 @@
-In this example, we'll show how to use subscripts.
+In this example, we'll show how to use subscripts. We have 4 parameters here, ```A``` and ```B``` are both sequence of matrix, ```w``` is a sequence of scalar, ```P``` is a matrix.
 ```
 B_i = A_i
 C = sum_j A_j
