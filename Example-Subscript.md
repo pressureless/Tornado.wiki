@@ -18,6 +18,18 @@ P: ℝ ^ (2 × 2): a matrix
 ```
 In the where block, we have 4 parameters, ```A``` and ```B``` are both sequence of matrix, since they use the same subscript ```i```, we will check the dimension in output language. Parameter ```w``` is a sequence of scalar, ```P``` is a matrix.
 
+The first statement defines a new sequence ```C``` which is just a copy of ```A```.
+
+```D``` is defined as the summation over all the value in ```A```. We use a different subscript ```j``` here.
+
+```E``` is another summation, since the dimension of ```A``` and ```B``` are the same, the summation is valid. We use parenthesis to wrap the addition.
+
+```F``` shows nested summations.
+
+```T``` shows the quick way to specify the elements inside a matrix. 
+
+```Q``` is initialized as ```P```. Then we change the diagonal value in ```Q``` by a summation with if conditions.
+
 
 The output Eigen code is as follows.
 ```C++
