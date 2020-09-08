@@ -1,4 +1,4 @@
-In this example, we'll show the constants used in our language.
+In this example, we'll show the constants used in our language. We only use two constants for now: ```e``` and ```π```
 ```
 b = 1e-7 a
 A = π/b
