@@ -26,8 +26,8 @@ We can use ```ℝ``` and ```ℤ``` to specify data type in vector. Keyword ```ve
 We can define vector parameters ```a```,```b```,```c``` inside ```where``` block as follows, all of them have dimension ```n```.
 ```
 a: vector(n) : a vector with real type
-b: ℝ^(n) : a vector with integers
-c: ℤ^n : a vector with real type
+b: ℝ^(n) : a vector with real value 
+c: ℤ^n : a vector with integers
 ```
 # Matrix
 Matrix is be defined as follows.
@@ -37,6 +37,14 @@ matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} di
     ;
 ```
 The grammar is similar to Vector, we need two ```dimension``` to specify the matrix.
+
+We can define matrix parameters ```a```,```b```,```c``` inside ```where``` block as follows, all of them have dimensions ```n×n```.
+```
+a: matrix(n, n) : a matrix with real type
+b: ℝ^(n × n) : a matrix with real value
+c: ℤ^(n × n) : a matrix with integers
+```
+
 # Set
 Set is be defined as follows.
 ```
