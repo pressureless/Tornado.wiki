@@ -1,4 +1,4 @@
-Vectors and matrices are the core parts in our language. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
+Vectors and matrices are the core parts in our language. Vectors are just special matrices with column dimension be 1. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
 # Dense matrix
 The grammar for dense matrix is as follows.
 ```
@@ -27,7 +27,13 @@ where
 a: scalar
 b: scalar
 ```
-Matrix ```A``` is defined as a ```2×2``` matrix. The first row contains ```a``` and ```2``` while the second row contains ```b``` and ```3```. Outside a matrix, ```space``` means multiplication while it has different meaning inside a matrix. We have to use ```juxtaposition``` or ```*``` for multiplication inside a matrix.
+```A``` is defined as a ```2×2``` matrix. The first row contains ```a``` and ```2``` while the second row contains ```b``` and ```3```. Outside a matrix, ```space``` means multiplication while it has different meaning inside a matrix. We have to use ```juxtaposition``` or ```*``` for multiplication inside a matrix. In the following example, ``` B``` is a ```2×1``` matrix, the first row is ```a*2``` and the second row is ```b*3```.
+```
+B = [a2; b3]
+where
+a: scalar
+b: scalar
+```
 
 All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```C``` is a 4×2 matrix.
 ```
