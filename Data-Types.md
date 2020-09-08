@@ -5,7 +5,14 @@ Scalar is be defined as follows.
 ```
 scalar_type = 'scalar' | 'ℝ' | 'ℤ';
 ```
-```ℝ``` represents real value and ```ℤ``` means integer. Keyword ```scalar``` is the same as ```ℝ```
+```ℝ``` represents real value and ```ℤ``` means integer. Keyword ```scalar``` is the same as ```ℝ```.
+
+We can define scalar parameters ```a```,```b```,```c``` inside ```where``` block as follows.
+```
+a: scalar : a scalar value
+b: ℝ : a real number
+c: ℤ : an integer
+```
 # Vector
 Vector is be defined as follows.
 ```
