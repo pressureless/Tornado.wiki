@@ -22,6 +22,13 @@ vector_type = 'vector' {hspace} '(' {hspace} dimension {hspace}')'
     ;
 ```
 We can use ```ℝ``` and ```ℤ``` to specify data type in vector. Keyword ```vector``` means real type. ```dimension``` tells the size of vector.
+
+We can define vector parameters ```a```,```b```,```c``` inside ```where``` block as follows, all of them have dimension ```n```.
+```
+a: vector(n) : a vector with real type
+b: ℝ^(n) : a vector with integers
+c: ℤ^n : a vector with real type
+```
 # Matrix
 Matrix is be defined as follows.
 ```
