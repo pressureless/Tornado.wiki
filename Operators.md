@@ -29,7 +29,7 @@ norm_operator = ('||' {hspace} expression {hspace} '||'
 ```
 
 # Products
-We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```.
+We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```. Most of these products have similar grammar.
 ```
 inner_product_operator = (('<' {hspace} expression {hspace} ',' {hspace} expression {hspace} '>')
     | ('⟨' {hspace} expression {hspace} ',' {hspace} expression {hspace} '⟩'))
@@ -41,7 +41,9 @@ cross_product_operator = factor {hspace} '×' {hspace} factor;
 kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
+For ```inner product```, ```cross product``` and ```dot product```, the two ```factor``` must be vectors with same dimension. For ```cross product```, the dimensions must be ```3```.
 
+For ``frobenius product```, ```hadamard product``` and ```kronecker product```, they can be either vectors or matrices with sam dimensions.
 
 # Transpose Operator
 ```
