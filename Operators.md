@@ -15,6 +15,7 @@ For the second rule, ```factor``` is supposed to be a matrix.
 For the general rule, the power ```factor``` must be scalar type.
 
 # Norm
+Our grammar for norm support additional subscript and superscript.
 ```
 norm_operator = ('||' {hspace} expression {hspace} '||'
     | '‖' {hspace} expression {hspace} '‖'
@@ -27,6 +28,12 @@ norm_operator = ('||' {hspace} expression {hspace} '||'
     ]
     ;
 ```
+
+If ```expression``` is a scalar, then norm will be the absolute value.
+
+If ```expression``` is a vector, then norm will be the absolute value.
+
+If ```expression``` is a matrix, the subscript can only be ```F``` or ```∞```, representing the frobenius norm and the nuclear norm.
 
 # Products
 We support various products like ```inner product```, ```frobenius product```, ```hadamard product```, ```cross product```, ```kronecker product``` and ```dot product```. 
