@@ -83,3 +83,14 @@ Optimization operator can only output code for Numpy and Latex.
 ```
 optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' {hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
 ```
+
+```
+b = min_(i ∈ ℝ) 3i+a
+s.t.
+i > 4
+i < 9 
+
+where 
+
+a: scalar 
+```
