@@ -55,6 +55,13 @@ This operator allows users to solve an linear equation.
 ```
 solver_operator = identifier {hspace} '\' {hspace} identifier;
 ```
+The following example will calculate ```x``` that satisfies ```Ax = B```.
+```
+x = B \ A 
+where
+A: ℝ ^ (2 × 2): a matrix
+B: ℝ ^ (2 × 2): a matrix 
+```
 
 # Integral Operator
 ```
