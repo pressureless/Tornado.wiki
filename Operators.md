@@ -70,7 +70,7 @@ integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspac
 
 domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
 ```
-In the following example, ```b``` and ```c``` are the same. The integrand is ```a*i```
+In the following example, ```b``` and ```c``` are the same. The variable is ```i``` and the integrand is ```i*a```. The limits of the integral are ```1``` and ```2```.
 ```
 b = int_[1, 2] ia ∂i
 c = int_1^2 ia ∂i
