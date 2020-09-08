@@ -5,9 +5,9 @@ b = int_[1, 2] ia ∂i
 c = int_0^3  int_[1, 2] ia ∂i ∂j
 
 d = argmax_(i ∈ ℝ) 3i+a
-        s.t.
-        i > 4
-        i < 9 
+s.t.
+i > 4
+i < 9 
 
 where 
 
