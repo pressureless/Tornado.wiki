@@ -24,7 +24,17 @@ matrix_type = 'matrix' {hspace} '(' {hspace} dimension  {hspace} ',' {hspace} di
 ```
 The grammar is similar to Vector, we need two ```dimension``` to specify the matrix.
 # Set
-
+Set is be defined as follows.
+```
+set_type
+    = '{' {hspace} ('ℝ'|'ℤ') {hspace} {'×' {hspace} ('ℝ'|'ℤ') {hspace} }'}'
+    | '{' {hspace} ('ℝ'|'ℤ') {hspace} '^' {hspace} integer {hspace} '}'
+    | '{' {hspace} (/\u211D/ | /\u2124/) {/[\u2070\u00B9\u00B2\u00B3\u2074-\u2079]/} {hspace} '}'    
+    ;
+```
+In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings to specify the dimension for the set.
 # Sequence
+We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
 
 # Function
+The grammar for function is defined in this page.
