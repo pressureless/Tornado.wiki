@@ -55,8 +55,6 @@ kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
 
-# Integral Operator
-
 # Transpose Operator
 ```
 trans_operator = factor 'ᵀ';
@@ -67,4 +65,15 @@ We support two methods to define transpose operator. Either normal ```^T``` in `
 This operator allows users to solve an linear equation.
 ```
 solver_operator = identifier {hspace} '\' {hspace} identifier;
+```
+# Integral Operator
+```
+integral_operator = (INT|'∫') '_' (domain | ((integer|identifier_alone) {hspace} '^' {hspace} (integer|identifier_alone) )) {hspace} expression {hspace} ('d'|'∂') identifier_alone;
+
+domain = '[' {hspace} (integer|identifier_alone) {hspace} ',' {hspace} (integer|identifier_alone) ']';
+```
+
+# Optimization Operator
+```
+optimize_operator = ('min'|'max'|'argmin'|'argmax') '_(' {hspace} identifier_alone {hspace} 'in' {hspace} params_type {hspace} ')' {hspace} expression {{{hspace} {separator} {hspace}} SUBJECT_TO {{hspace} {separator} {hspace}} multi_cond};
 ```
