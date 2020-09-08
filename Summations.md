@@ -28,4 +28,4 @@ where
 A_k:scalar
 a:scalar
 ```
-The output code for summation is in page.
+The output code for summation is in [Subscript](Example-Subscript) page.
