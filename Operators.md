@@ -8,9 +8,11 @@ power_operator = factor {hspace} '^T'
     | factor {hspace} '^' {hspace} factor
     ;
 ```
-For the first rule, if ```T``` hasn't been defined, the it means transpose operator, otherwise it's regarded as the normal power.
+For the first rule, if ```T``` hasn't been defined, then it means transpose operator, otherwise it's regarded as the normal power.
 
 For the second rule, ```factor``` is supposed to be a matrix.
+
+For the general rule, the power ```factor``` must be scalar type.
 
 # Norm
 ```
