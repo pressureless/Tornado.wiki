@@ -35,12 +35,12 @@ a: scalar
 b: scalar
 ```
 
-All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```C``` is a 4×2 matrix.
+All the elements in ```A``` are scalar value. In addition to scalar value, the element insider a matrix can also be matrix or vector, the matrix then is called a ```block matrix```. In the next example, matrix ```T``` is a 4×2 matrix.
 ```
-C = [A B]
+T = [P Q]
 where
-A: ℝ ^ (2 × 2): a matrix
-B: ℝ ^ (2 × 2): a matrix
+P: ℝ ^ (2 × 2): a matrix
+Q: ℝ ^ (2 × 2): a matrix
 ```
 
 
