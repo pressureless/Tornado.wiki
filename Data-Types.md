@@ -37,4 +37,4 @@ In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings 
 We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
 
 # Function
-The grammar for function is defined in [Functions](Functions) page
+The grammar for function is defined in [Functions](Functions) and [Builtin Functions](Builtin-Functions) pages
