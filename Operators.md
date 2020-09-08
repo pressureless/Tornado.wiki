@@ -22,36 +22,17 @@ norm_operator = ('||' {hspace} expression {hspace} '||'
     ;
 ```
 
-# Inner Product
+# Products
+We support various products like inner product, frobenius product, hadamard product, cross product, kronecker product and dot product.
 ```
 inner_product_operator = (('<' {hspace} expression {hspace} ',' {hspace} expression {hspace} '>')
     | ('⟨' {hspace} expression {hspace} ',' {hspace} expression {hspace} '⟩'))
     {'_' identifier}
     ;
-```
-
-# Frobenius Product
-```
 frobenius_product_operator = factor {hspace} ':' {hspace} factor;
-```
-
-# Hadamard Product
-```
 hadamard_product_operator = factor {hspace} '○' {hspace} factor;
-```
-
-# Cross Product
-```
 cross_product_operator = factor {hspace} '×' {hspace} factor;
-```
-
-# Kronecker Product
-```
 kronecker_product_operator = factor {hspace} '⨂' {hspace} factor;
-```
-
-# Dot Product
-```
 dot_product_operator = factor {hspace} '⋅' {hspace} factor;
 ```
 
