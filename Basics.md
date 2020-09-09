@@ -18,7 +18,7 @@ Directives are always at the beginning of the source code. If we're going to imp
 
 # Single character identifiers
 
-Jux
+By default, we use single character as identifier, the user can use backticks to support multiple characters. 
 
 # Definition for parameters
 All parameters are defined inside the ```where``` block, here is the grammar.
