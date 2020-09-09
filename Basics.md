@@ -15,3 +15,6 @@ We use ```line``` or ```semicolon``` as separator between different parts. For a
 
 Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives.
 
+# Single character identifiers
+
+Jux
