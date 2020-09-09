@@ -10,6 +10,7 @@ where
 
 a: scalar: angle 
 ```
+The function has one scalar parameter ```a```
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
