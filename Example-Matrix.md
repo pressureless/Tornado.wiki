@@ -23,7 +23,7 @@ T: { ℤ × ℤ }
 ```
 ```A``` is the transpose of a general matrix
 
-```B``` and ```C``` are both matrices, we show a single identifier and an expression as the element inside the matrix.
+```B``` and ```C``` are both block matrices, we show a single identifier and an expression as the element inside the matrix.
 
 ```D``` shows the number matrix and dimension inference.
 
