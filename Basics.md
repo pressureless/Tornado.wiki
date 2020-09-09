@@ -18,3 +18,10 @@ Directives are always at the beginning of the source code. If we're going to imp
 # Single character identifiers
 
 Jux
+
+# Definition for parameters
+All parameters are defined inside where block, here is the grammar.
+```
+where_condition = identifier {hspace} ':' {hspace} la_type { {hspace} ':' {hspace} description};
+```
+```identifier``` is the name of parameters, ```la_type``` specifies the data type, ```description``` is a string that user can show the usage of the parameter.
