@@ -55,6 +55,13 @@ set_type
     ;
 ```
 In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings to specify the dimension for the set.
+
+We can define set parameters ```a```,```b```,```c``` inside ```where``` block as follows.
+```
+a: {ℝ × ℝ} : a 2 dimensional set with real type
+b: ℤ^2 : a 2 dimensional set with int type
+c: ℤ² : a 2 dimensional set with int type
+```
 # Sequence
 We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
 
