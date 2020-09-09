@@ -12,4 +12,4 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ∅ | Empty parameters  |  
 |  → | Definition for function  |  
 |  ∞ | Subscript for norm  |  
-|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Set definition|
+|```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Type definition for set|
