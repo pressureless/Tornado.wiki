@@ -14,7 +14,8 @@ P: ℝ ^ 3: a vector
 M: ℝ ^ (3×3): a matrix
 N: ℝ ^ (3×3): a matrix
 ```
-```A``` is the inner product between ```T``` and ```P```, ```B``` has a subscript ```M```, ```C``` is the frobenius product between ```M``` and ```N```, ```D``` is the hadamard product, ```E``` is the cross product, ```F``` is the kronecker product, ```G``` is the dpt product
+```A``` is the inner product between ```T``` and ```P```, ```B``` has a subscript ```M```, ```C``` is the frobenius product between ```M``` and ```N```, ```D``` is the hadamard product, ```E``` is the cross product, ```F``` is the kronecker product, ```G``` is the dot product
+
 The output Eigen code is as follows.
 ```C++
 /**
