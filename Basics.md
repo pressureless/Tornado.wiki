@@ -18,7 +18,9 @@ Directives are always at the beginning of the source code. If we're going to imp
 
 # Single character identifiers
 
-By default, we use single character as identifier, the user can use backticks to support multiple characters. More details are in [Identifiers](Identifier) page. 
+The language is very terse. By default, we use single character as identifier, the user can use backticks to support multiple characters. More details are in [Identifiers](Identifier) page. 
+
+In addition to ```*```, ```Juxtaposition``` and ```space``` also represent multiplication in our language. This is very convenient for user to write the statement, on the other side, the language has to deal with ```space``` elsewhere, thus the user will see lots of ```{space}``` in our grammar.
 
 # Definition for parameters
 All parameters are defined inside the ```where``` block, here is the grammar.
