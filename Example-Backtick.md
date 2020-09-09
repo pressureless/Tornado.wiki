@@ -16,9 +16,9 @@ where
 `Energy`_`index`: ℝ ^ (2 × 2): a sequence
 ```
 
-We have three statement here. A is the multiplication of three scalar parameters. These variables show that backtick can wrap any special symbols, unicode language characters and math symbols.
+We have three statement here. ```A``` is the multiplication of three scalar parameters. These variables show that backtick can wrap any special symbols, unicode language characters and math symbols.
 
-B is also computed with three variables. Since these strings may be the keywords in output languages, we need to convert the names to valid ones.
+```B``` is also computed with three variables. Since these strings may be the keywords in output languages, we need to convert the names to valid ones.
 
 The final statement shows backtick can be used as a subscript.
 
