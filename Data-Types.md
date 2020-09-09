@@ -54,7 +54,7 @@ set_type
     | '{' {hspace} (/\u211D/ | /\u2124/) {/[\u2070\u00B9\u00B2\u00B3\u2074-\u2079]/} {hspace} '}'    
     ;
 ```
-In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings to specify the dimension for the set.
+In addition to ```ℝ``` and ```ℤ```, we also support several unicode strings ```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹``` to specify the dimension for the set.
 
 We can define set parameters ```a```,```b```,```c``` inside ```where``` block as follows.
 ```
