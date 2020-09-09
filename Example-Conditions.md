@@ -6,6 +6,7 @@ where
 A: ℝ ^ (3 × 3): a matrix
 ```
 ```Q``` is initialized as parameter ```A```.Then we use a conditional summation to specify the diagonal value inside ```Q```.
+
 The output Eigen code is as follows.
 ```C++
 /**
