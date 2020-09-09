@@ -11,7 +11,7 @@ where
 a: scalar: angle 
 ```
 
-We use line or semicolon as separator between different parts. For all the parts, only statement is required, the other three are optional. 
+We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
 Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives.
 
