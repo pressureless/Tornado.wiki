@@ -1,5 +1,4 @@
-<img src="assets/laq.png" width=200px>
-[//]: <> (This is also a comment.)
+<img src="assets/la.png" width=0px>
 [Home](Home)
 
 ## Grammar
