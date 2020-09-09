@@ -18,7 +18,7 @@ Q: ℝ^(2×1)
 
 ```B``` shows the unary operator on matrix.
 
-```C``` is calculated by ```P``` and ```Q```. Since ```P``` is a vector and ```Q``` is a matrix with dimensions ```2×1```, their type are the same.
+```C``` is calculated by ```P``` and ```Q```. Since ```P``` is a vector and ```Q``` is a matrix with dimensions ```2×1```, their types are the same.
 The output Eigen code is as follows.
 ```C++
 /**
