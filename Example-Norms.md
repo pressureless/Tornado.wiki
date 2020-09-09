@@ -16,6 +16,12 @@ a: scalar
 T: ℝ ^ 2: vector
 P: ℝ ^ (2×2): a sequence
 ```
+```b``` is the absolute value of parameter ```a```.
+
+```A```,```B```,```C```,```D``` show different norms for vector ```T```. ```E``` and ```F``` show the subscript and superscript at the same time.
+
+```G``` and ```H``` are the nuclear and frobenius norm of matrix ```P```.
+
 The output Eigen code is as follows.
 ```C++
 /**
