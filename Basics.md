@@ -10,7 +10,7 @@ where
 
 a: scalar: angle 
 ```
-The function has one scalar parameter ```a```
+The code has one scalar parameter ```a```, it imports function ```sin``` from the builtin package ```trigonometry```. There's only one statement here and ```B```` is the return value for this function.
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
