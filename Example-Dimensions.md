@@ -11,7 +11,7 @@ N: ℝ^( h×n )
 ```
 ```A``` and ```B``` are both sequences, since they are defined with the same subscript ```i```, we will check the dimensions in output code.
 
-Similarly, matrix ```M``` and ```N``` have save dimensions ```h×n```, both ```h```and ```n``` are symbols, we will check them too.
+Similarly, matrix ```M``` and ```N``` have save dimensions ```h×n```, both ```h```and ```n``` are symbols with unknown value, we will check them too.
 
 The output Eigen code is as follows.
 ```C++
