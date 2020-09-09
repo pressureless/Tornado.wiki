@@ -14,7 +14,7 @@ The code has one scalar parameter ```a```, it imports function ```sin``` from th
 
 We use ```line``` or ```semicolon``` as separator between different parts. For all the parts, only statement is required, the other three are ```optional```. 
 
-Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives.
+Directives are always at the beginning of the source code. If we're going to import functions from libraries, we have to add associated directives. More details for directives are in [Builtin Functions](Builtin-Functions) page.
 
 # Single character identifiers
 
