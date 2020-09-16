@@ -30,7 +30,7 @@ B: ℝ^(k) : a vector with dimension k
 f: ℝ^(k) -> ℝ^(k × k) : a function that takes two scalar parameters and returns a scalar
 ```
 
-If ```k``` is only define inside the function, then the parameter can have any dimension. In this case, function call ```f(A)``` and ```f(B)``` are both valid.
+If ```k``` is only define inside the function, then the parameter can have any dimension. In this case, function call ```f(A)``` and ```f(B)``` are both valid, the return value will be a ```m×m``` matrix and ```n×n``` matrix respectively.
 
 ```
 A: ℝ^(m) : a vector with dimension m
