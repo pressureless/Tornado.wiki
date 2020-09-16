@@ -15,7 +15,7 @@ The parameter for all the four functions can only be ```scalar value```.
 
 # Functions that need an import directive
 
-For now, we only support the trigonometry library, here is the list of them.
+For now, we only support the ```trigonometry``` library, here is the list of them.
 ```sin```, ```asin```, ```cos```, ```acos```, ```tan```, ```atan```, ```atan2```, ```sinh```, ```asinh```, ```cosh```, ```acosh```, ```tanh```, ```atanh```, ```cot```, ```sec```, ```csc```
 
 In order to use them, we need to import them at the beginning of the input file.
