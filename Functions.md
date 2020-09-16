@@ -20,6 +20,10 @@ g: ℝ^(2) -> ℝ^(2 × 2): a function that takes one vector as parameter and re
 h: scalar, scalar -> ℝ : a function that takes two scalar parameters and returns a scalar
 ```
 
+# Template parameters
+Parameters like matrix, vector may have symbols as the dimension, if the symbols are not defined elsewhere, then such parameter is regarded as a template parameter, meaning the input can be any dimension. Otherwise we have to check the dimension be corresponding to other parameters in where block that use the same symbol.
+ for  symbols functions in where block, we can use 
+
 # Function Usage
 The way to call a function in our language is straightforward.
 ```
