@@ -21,7 +21,7 @@ h: scalar, scalar -> ℝ : a function that takes two scalar parameters and retur
 ```
 
 # Template parameters
-Parameters like matrix and vector may have symbols as their dimensions, if the symbols are not defined elsewhere, then such parameter is regarded as a template parameter, meaning the input can have any dimension. Otherwise we have to check the dimension be corresponding to other parameters in where block that use the same symbol.
+Parameters like matrix and vector may have symbols as their dimensions, if the symbols are not defined elsewhere, then such parameters are regarded as template parameters, meaning the input can have any dimension. Otherwise we have to check the dimension be corresponding to other parameters in where block that use the same symbol.
 
 In the following example, the parameter for function ```f``` must have the same dimension as vector ```B```, function call like ```f(B)``` is valid, but ```f(A)``` will cause an error.
 ```
