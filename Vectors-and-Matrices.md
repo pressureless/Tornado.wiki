@@ -61,7 +61,7 @@ number_matrix
     | 'I' '_' (integer | identifier)
     ;
 ```
-Number matrix can only be used inside the block matrix. It's convenient to represent some sub matrices consisting of numbers. For example, the identity matrix and zeros matrix.
+Number matrix can only be used ```inside``` the block matrix. It's convenient to represent some sub matrices consisting of numbers. For example, the ```identity matrix``` and ```zeros matrix```.
 ```
 B = [A 1_2,2; 0 0_2,2]
 where
