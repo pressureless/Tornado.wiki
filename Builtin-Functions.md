@@ -1,6 +1,6 @@
 There're many common functions in Linear algebra. In order to make them easy for users to call in different languages, we provide some of them as builtin functions. 
 
-We categorize them into two types: functions that can be called directly or functions that require an import directive.
+We categorize them into two types: functions that can be called ```directly``` or functions that require an ```import directive```.
 
 # Functions that can be called directly
 
@@ -11,7 +11,7 @@ log_func = 'log' '(' {hspace} expression {hspace} ')'
 ln_func = 'ln' '(' {hspace} expression {hspace} ')'
 sqrt_func = 'sqrt' '(' {hspace} expression {hspace} ')'
 ```
-The parameter for all the four functions can only be scalar value.
+The parameter for all the four functions can only be ```scalar value```.
 
 # Functions that need an import directive
 
