@@ -3,6 +3,7 @@ Here we list all the keywords used in our grammar.
 | Keywords   | Description |   
 |--- |---| 
 |```where```, ```given```|Separate parameters block and statements|
+|```index```  | Index type specification  |   
 |```int```  | Integration  |   
 |```otherwise```  | Sparse matrix definition  |   
 | ```sum```  | Summation  |   
