@@ -1,6 +1,8 @@
-<img src="assets/la.png" width=0px>
+[![I heart LA](assets/identity-hearts.png)](Home)
 
-[Home](Home)
+- [Home](Home)
+- [Installation](Installation)
+- [Gallery](https://i-heart-la.github.io/gallery/)
 
 ## Grammar
 

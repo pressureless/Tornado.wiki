@@ -1,28 +1,93 @@
-Welcome to the {} wiki!
+# I heart LA: Compilable Markdown for Math
+
+I heart LA is a compilable markdown for math. It can generate working code in your favorite language (C++, Python, more to come) and LaTeX from snippets like this:
+
+```
+∑_i a_i b_i
+where
+a_i: ℝ
+b_i: ℝ
+```
+
+or this:
+
+```
+A_ij = { 1 if (i,j) ∈ E
+         0 otherwise
+where
+A: ℝ^(n × n)
+E: { ℤ × ℤ }
+n: ℤ
+```
+
+or this:
+
+```
+[ t^3 t^2 t 1 ] [ -1  3 -3  1
+                   3 -6  3  0
+                  -3  3  0  0
+                   1  0  0  0 ] P
+where
+t: ℝ
+P: ℝ^(4 × d)
+```
 
 If you encounter any bugs, please create an issue!
 
-# How to use our tool
-We provide two ways to use our tool: the command line and the GUI.
+## How to get I heart LA
+Download a [release](https://github.com/pressureless/linear_algebra/releases) or following the [installation instructions](Installation).
 
-## The command line
+## How to use I heart LA
+There are two ways to use I heart LA: the command line and the GUI. You can see several demos [here](https://i-heart-la.github.io/gallery/)
+
+### The command line
 The -h and –help parameters provide full usage information:
 ```
 $ python3 linear_algebra.py -h
-usage: linear_algebra.py [-h] [-o OUTPUT] [--GUI] [input [input ...]]
+usage: linear_algebra.py [-h] [-o {numpy,eigen,latex}] [--GUI]
+                         [input [input ...]]
 
-I heart LA
+I Heart LA
 
 positional arguments:
-  input
+  input                 The I Heart LA files to compile.
 
 optional arguments:
   -h, --help            show this help message and exit
-  -o OUTPUT, --output OUTPUT
-                        Type of output languages
-  --GUI                 Editor for {}
+  -o {numpy,eigen,latex}, --output {numpy,eigen,latex}
+                        The output language
+  --GUI                 Launch the GUI editor
 ```
 
-The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically.
+The GUI will show up as long as ```--GUI``` option exists. In this case, if there's an input file, the GUI will load the file and compile the content automatically. In command line, You can use ```-o``` option to specify output language like ```-o numpy```, ```-o eigen``` and ```-o latex```. You can output more than one language using ```,``` as separator, for example, ```-o numpy,eigen``` will generate both Numpy and Eigen code. If you don't use ```-o``` option, it will generate all three output languages by default.
 
-## The GUI
+### The GUI
+
+In order to make our tool easy for developers to use, we also provide a user friendly GUI. We provide several menus: ```File``` enables developers to open and save the source code and the output language code. ```Edit``` supports common operations like copy, paste, cut, redo and undo. ```Run``` supports compiling. ```Languages``` is used to switch between output languages like C++ and Python.
+
+<img alt="The GUI window" src="assets/GUI.png" width=850px>
+
+The GUI contains four panels. The ```left panel``` contains the source code. It highlights different parts like the keywords, the parameters in the where block, the numbers with different colors. The ```middle panel``` shows the output languages, it uses different colors style to highlight them. The ```right panel``` contains the rendered Latex pdf file. If there’s a bug in the Latex code causing compile error, then the highlighted source code of Latex will show up. 
+
+The ```bottom panel``` shows important messages indicating whether the code compiles successfully or failed with some reasons. The ```status bar``` also contains two parts: the left part shows the compiling status and the right part shows the combined line number and column number.
+
+
+### Unicode
+
+Unicode characters should be first-class, and entering them isn't that difficult in most environments these days. We would like our GUI to make it easy, too.
+
+On macOS, you can set up system-wide substitutions (System Preferences > Keyboard > Text) for the characters you use a lot, such as \R for ℝ, \Z for ℤ, \times for ×, \in for ∈, \sum for ∑, \dot for ⋅, ^T for ᵀ, etc.
+
+Vim has digraphs: https://github.com/vim/vim/blob/master/runtime/doc/digraph.txt
+
+Emacs has a TeX input mode, among other ways to enter Unicode characters: https://www.emacswiki.org/emacs/UnicodeEncoding
+
+We would like to hear from Windows users.
+
+Our GUI editor's substitutions are a work in progress. The current list is:
+{'R': 'ℝ', 'Z': 'ℤ', 'x': '×', 'times': '×', 'inf': '∞', 'in': '∈', 'sum': '∑',
+'had': '○', 'kro': '⨂', 'dot': '⋅', 'T': 'ᵀ', 'par': '∂', 'emp': '∅',
+'arr': '→', 'int': '∫', 'dbl': '‖', 'pi': 'π', 'sig': 'σ', 'rho': 'ρ',
+'phi': 'ϕ', 'the': 'θ'}
+
+In the latest release, you access them by typing \sum\ for ∑. In the next release (or if you run from source), you type \sum as in TeX (no more trailing \).
