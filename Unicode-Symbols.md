@@ -8,10 +8,15 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ○  | Hadamard product operator  |   
 |  ⨂ | Kronecker product operator  |   
 |  ⋅ | Dot product operator  |   
+|  ∑ | Summation operator  |   
+|  ‖ | Norm operator  |   
+|  ∫ | Integral operator  |   
 |  ᵀ | Transpose operator  |   
 |  ∅ | Empty parameters  |  
 |  → | Definition for function  |  
 |  ∞ | Subscript for norm  |  
+| ≤ ≥ ±| Binary operator  |  
+| 𝟙 | Number matrix  |  
 |  ⁻¹ | Inverse operator  |  
 |```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Superscript numbers|
 |```₀```,```₁```,```₂```,```₃```,```₄```,```₅```,```₆```,```₇```,```₈```,```₉```| Subscript numbers|
