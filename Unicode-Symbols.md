@@ -15,7 +15,7 @@ We use many unicode symbols in our grammar. Here we list all of them and show wh
 |  ∅ | Empty parameters  |  
 |  → | Definition for function  |  
 |  ∞ | Subscript for norm  |  
-| ≤ ≥ ± ≠ ∈ ∉| Binary operator  |  
+| ≤ ≥ ± ≠ ∈ ∉ ÷| Binary operator  |  
 | 𝟙 | Number matrix  |  
 |  ⁻¹ | Inverse operator  |  
 |```⁰```,```¹```,```²```,```³```,```⁴```,```⁵```,```⁶```,```⁷```,```⁸```,```⁹```| Superscript numbers|
