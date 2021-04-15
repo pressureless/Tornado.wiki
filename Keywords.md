@@ -4,7 +4,8 @@ Here we list all the keywords used in our grammar.
 |--- |---| 
 |```where```, ```given```|Separate parameters block and statements|
 |```index```  | Index type specification  |   
-|```int```  | Integration  |   
+|```int```  | Integration  |    
+|```if```  | If conditions in sparse matrix or summation  |   
 |```otherwise```  | Sparse matrix definition  |   
 | ```sum```  | Summation  |   
 | ```sparse``` | Attributes for matrix type  |   
