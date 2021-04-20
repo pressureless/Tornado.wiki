@@ -29,7 +29,7 @@ from trigonometry: sin
 
 The grammar for those functions is very similar, here we only list two representatives.
 ```
-sin_func = 'sin' {'^' integer} '(' {hspace} expression {hspace} ')';
+sin_func = 'sin' {('^' integer) | unicode_integer} '(' {hspace} expression {hspace} ')';
 atan2_func = 'atan2' '(' {hspace} expression {hspace} params_separator {hspace} expression {hspace} ')';
 ```
 Atan2 function requires two parameters while other functions all require one parameter as sin function.
