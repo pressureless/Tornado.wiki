@@ -70,10 +70,10 @@ The subscript can be any identifier, it only means the parameter is a sequence. 
 We can define sequence parameters ```A```,```B```,```C```,```D```,```E``` inside ```where``` block as follows, ```A``` and ```B``` have the same length. ```D``` and ```E``` have the same length
 ```
 A_i: matrix(n, n) : a sequence of matrice
-B_i: ℝ^n : a sequence of vectors
-C_j: scalar : a sequence of scalars
-D_k: { ℤ² } : a sequence of sets
-E_k: ℤ -> ℤ : a sequence of functions
+B_i: ℝ^n : a sequence of vector
+C_j: scalar : a sequence of scalar
+D_k: { ℤ² } : a sequence of set
+E_k: ℤ -> ℤ : a sequence of function
 ```
 
 
