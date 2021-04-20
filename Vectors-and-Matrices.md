@@ -1,4 +1,4 @@
-Vectors and matrices are the core parts in our language. Vectors are just special matrices with column dimension be ```1```, so we use matrices as examples in this page. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
+Vectors and matrices are the core components in our language. Inside a block matrix, vectors are just special matrices with column dimension be ```1```. We'll show how to define and use them. Matrix type is defined in [Data Types](Data-Types). Here we focus on matrix in expression.
 # Vector
 The grammar for vector is as follows.
 ```
