@@ -4,7 +4,11 @@ The grammar for vector is as follows.
 ```
 vector = '(' {hspace} exp+:expression {{hspace} ',' {hspace} exp+:expression}+ {hspace} ')'
 ```
-
+The ```expression``` here can be scalar or vector. In the following example, ```b``` is a new vector with size as 4.
+```
+a = (1, 2, 3)
+b = (a, 4)
+```
 # Dense matrix
 The grammar for dense matrix is as follows.
 ```
