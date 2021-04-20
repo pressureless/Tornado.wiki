@@ -63,7 +63,7 @@ b: { ℤ^2 }: a 2 dimensional set with int type
 c: { ℤ² } : a 2 dimensional set with int type
 ```
 # Sequence
-We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector``` and ```Matrix```) and identifier with subscript to specify a sequence.
+We don't have a separate rule to define a sequence. Instead we rely on general data types(```Scalar```,```Vector```, ```Matrix```, ```Set``` and ```Function```) and identifier with subscript to specify a sequence.
 
 The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
 
