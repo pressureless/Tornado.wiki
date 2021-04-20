@@ -1,4 +1,4 @@
-We support six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Sequence``` and ```Function```.
+We support six different types of parameters: ```Scalar```, ```Vector```, ```Matrix```, ```Set```, ```Function``` and ```Sequence```.
 
 # Scalar
 Scalar is be defined as follows.
@@ -67,11 +67,13 @@ We don't have a separate rule to define a sequence. Instead we rely on general d
 
 The subscript can be any identifier, it only means the parameter is a sequence. However if two or more sequences use the same subscript, then it means they have the same length or dimension.
 
-We can define sequence parameters ```A```,```B```,```C``` inside ```where``` block as follows, ```A``` and ```B``` have the same length.
+We can define sequence parameters ```A```,```B```,```C```,```D```,```E``` inside ```where``` block as follows, ```A``` and ```B``` have the same length. ```D``` and ```E``` have the same length
 ```
 A_i: matrix(n, n) : a sequence of matrice
 B_i: ℝ^n : a sequence of vectors
-C_j: scalar : a sequence of scalar
+C_j: scalar : a sequence of scalars
+D_k: { ℤ² } : a sequence of sets
+E_k: ℤ -> ℤ : a sequence of functions
 ```
 
 
